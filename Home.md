@@ -1,9 +1,14 @@
 Welcome to the Automate wiki!
 
 
-## Fonctionnalités
+## Les automates finis
 
-Le projet permet de savoir si un automate est complet ou pas et peux le comppleter :
+Le projet permet de savoir si un automate est complet ou pas et peut le completer :
+
+
+> Un automate <span style="color:red">complet</span> est un automate qui a une transition pour chaque caractère du langage pour chaque état.
+Il ne peut pas y avoir de transition vide.
+
+
 ![img.png](img.png)
 
-Il dispose aussi d'un mini-dictionnaires du vocabulaire à connaitre pour le cours d'Automate
