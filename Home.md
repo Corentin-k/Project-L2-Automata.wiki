@@ -1,6 +1,12 @@
 Welcome to the Automate wiki!
 
 
+# Pour la mise en page markdown sur 
+
+https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+
+
+
 ## Les automates finis
 
 Le projet permet de savoir si un automate est complet ou pas et peut le completer :
