@@ -34,6 +34,8 @@ il existe donc :
 
 > Un automate <span style="color:red">déterministe</span> est un automate fini qui ne possède qu'une seule entrée et chaque état admet au plus une seule transition pour chaque "libéllé"
 
+![img_1.png](img_1.png)
+
 > Un automate <span style="color:red">complet</span> est un automate qui a une transition pour chaque caractère du langage pour chaque état.
 Il ne peut pas y avoir de transition vide.
 
@@ -41,11 +43,12 @@ Il ne peut pas y avoir de transition vide.
 
 > Un automate <span style="color:red">minimal</span> est un automate avec le plus petit nombre d'états, déterministe qui reconnait le langage L. Cet automate est unique.
 
+![img_3.png](img_3.png)
+![img_4.png](img_4.png)
 
 > Un automate <span style="color:red">standard</span> est un automate qui possède qu'une seule entrée et il ne dooit pas y avoir de transition vers cette entrée
 
-
-
+![img_2.png](img_2.png)
 
 
 
